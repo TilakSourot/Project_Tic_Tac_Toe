@@ -6,6 +6,8 @@ A menu-driven, two-player console Tic-Tac-Toe game built in C as part of the **F
 * **Tilak Sourot**
 * **Ronak Singh**
 * **Shashank Soni**
+* **Raghav Bhatia**
+* **Aditya Negi**
 
 ## Project Description
 This project is an interactive command-line implementation of the classic 3×3 Tic-Tac-Toe game. Designed with modular user-defined functions, it provides a complete game loop featuring built-in instructions, persistent match score tracking across multiple rounds, and robust input validation.
