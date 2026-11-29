@@ -22,7 +22,7 @@ int main() {
     // Menu-driven loop
     do {
         showMenu();
-        printf("Enter your choice (1-5): ");
+        printf("Enter your choice (1-5):- ");
 
         // Validate menu input
         if (scanf("%d", &choice) != 1) {
